@@ -1,6 +1,7 @@
 # VLeague changelog
 
 ## Unreleased
+- TASK-003 added preservation rules and [verified recovery instructions and GitHub findings](reports/TASK-003.md). Owner safeguards remain pending.
 
 - TASK-002 established the [Command Center](00_DASHBOARD.md), added repository operating guidance and archived the audit. Documentation only. Accepted 2026-12-28.
 
