@@ -8,7 +8,7 @@ Working branch `feature/football-only` · Base `development`
 |---|---|---|
 | [TASK-001 · Repository audit](reports/V0.1-AUDIT.md) | Completed | Owner accepted 2026-12-28 |
 | [TASK-002 · Command Center](reports/TASK-002.md) | Completed | Owner accepted 2026-12-28 |
-| [TASK-003 · Engineering safeguards](specifications/TASK-003.md) | Approved | Codex executes safeguards assignment only |
+| [TASK-003 · Engineering safeguards](specifications/TASK-003.md) | In Progress | Codex executes safeguards assignment only |
 | TASK-004–007 · Football-only implementation and validation | Proposed | Separate owner authorization required |
 
 Public deployment remains blocked by unresolved upstream licensing. Review [known issues](06_KNOWN_ISSUES.md) before planning a release.

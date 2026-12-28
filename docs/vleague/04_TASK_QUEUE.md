@@ -6,7 +6,7 @@ Codex executes approved work. ChatGPT reviews it. The Product Owner accepts it. 
 |---|---|---|---|---|
 | TASK-001 | Audit repository and baseline | Completed | Product Owner initial audit assignment · [Audit](reports/V0.1-AUDIT.md) | Accepted 2026-12-28 |
 | TASK-002 | Establish Command Center and archive audit | Completed | Product Owner Command Center assignment · [Setup report](reports/TASK-002.md) | Accepted 2026-12-28 |
-| TASK-003 | Establish engineering safeguards | Approved | [Assignment](specifications/TASK-003.md) · DEC-007 | Pending |
+| TASK-003 | Establish engineering safeguards | In Progress | [Assignment](specifications/TASK-003.md) · DEC-007 | Pending |
 | TASK-004 | Football-only experience | Proposed | Separate approval required | Pending |
 | TASK-005 | Dependency isolation | Proposed | Separate approval required | Pending |
 | TASK-006 | Backend isolation | Proposed | Separate approval required | Pending |

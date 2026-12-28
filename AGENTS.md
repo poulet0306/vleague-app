@@ -90,3 +90,11 @@ Postgres + Seq run in Docker (`docker compose up -d postgres seq`). The API runs
 ## VLeague assignments
 
 Start each VLeague assignment with the [Command Center operating protocol](docs/vleague/00_DASHBOARD.md#operating-protocol). Read the dashboard, project brief, decisions and task queue before acting. Work only on approved tasks and reserve completion for Product Owner acceptance.
+
+### VLeague preservation rules (DEC-007 and DEC-008)
+
+- Confirm the approved task, branch, paths and permitted operations before editing. Stop for clarification if the work needs a wider scope. The VLeague assignment governs which sports are exposed. Keep upstream development conventions for retained code.
+- Preserve source, dormant sports, shared dependencies, tests, migrations, data and Git history. Isolate only what the approved task requires. Never modify production data.
+- Use small, recoverable commits. Inspect the staged diff and record verification results. Verify recovery points, independent backups and technical protections before relying on them.
+- Obtain separate explicit Product Owner approval before destructive changes, repository-wide settings changes, merges or deployments. Check indirect workflow triggers before pushing or running CI. Never force-push, remove branches or delete repositories.
+- Keep secrets and credentials out of commits, logs, reports and review messages. Report access limitations without exposing sensitive values.
