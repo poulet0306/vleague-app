@@ -86,3 +86,7 @@ How to write docs:
 ## Running locally
 
 Postgres + Seq run in Docker (`docker compose up -d postgres seq`). The API runs on the host at `:8080` and the UI with Vite at `:5173`. Never run the Compose `webapi`/`frontend` services for local testing. For the full procedure, the port-5432 workaround, and seeding, see `.claude/skills/run-local/SKILL.md`.
+
+## VLeague assignments
+
+Start each VLeague assignment with the [Command Center operating protocol](docs/vleague/00_DASHBOARD.md#operating-protocol). Read the dashboard, project brief, decisions and task queue before acting. Work only on approved tasks and reserve completion for Product Owner acceptance.

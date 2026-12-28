@@ -1,0 +1,9 @@
+# VLeague changelog
+
+## Unreleased
+
+- TASK-002 established the [Command Center](00_DASHBOARD.md), added repository operating guidance and archived the audit. Documentation only. Awaiting review.
+
+## V0.0 baseline
+
+- TASK-001 inspected [22ce25fb](https://github.com/poulet0306/vleague-app/commit/22ce25fb06440be292055534cb986866d9f12613) and recorded [build, test and database results](reports/V0.1-AUDIT.md#executed-baseline). No application changes.
