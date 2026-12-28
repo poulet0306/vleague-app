@@ -16,6 +16,6 @@ Codex executes approved work. ChatGPT reviews it. The Product Owner accepts it. 
 
 - TASK-001 moved from Approved through In Progress to Ready for Review after baseline verification.
 - TASK-002 moved from Approved through In Progress to Ready for Review after documentation setup.
-- TASK-003 remains Proposed. Accepting either report does not authorize implementation.
+- Originally, TASK-003 was Proposed as football-only implementation. Accepting either report alone did not authorize implementation.
 
 - 2026-12-28: Product Owner accepted TASK-001 and TASK-002 and explicitly revised the previously unexecuted TASK-003 proposal to safeguards. Original football implementation proposal continues as TASK-004. No executed task ID reused. Only TASK-003 authorized (DEC-007/008).
