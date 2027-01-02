@@ -1,6 +1,6 @@
 # VLeague Command Center
 
-**V0.0 audit accepted. V0.1.0 safeguards ready for CTO review. Application implementation awaits separate approval.**
+**V0.0 audit accepted. V0.1.0 safeguards report accepted; owner controls pending. Application implementation awaits separate approval.**
 
 Working branch `feature/football-only` · Base `development`
 
@@ -8,7 +8,7 @@ Working branch `feature/football-only` · Base `development`
 |---|---|---|
 | [TASK-001 · Repository audit](reports/V0.1-AUDIT.md) | Completed | Owner accepted 2026-12-28 |
 | [TASK-002 · Command Center](reports/TASK-002.md) | Completed | Owner accepted 2026-12-28 |
-| [TASK-003 · Engineering safeguards](specifications/TASK-003.md) | Ready for Review | [CTO review and owner checklist](reports/TASK-003.md) |
+| [TASK-003 · Engineering safeguards](specifications/TASK-003.md) | Completed | [Outstanding owner checklist](reports/TASK-003.md) |
 | TASK-004–007 · Football-only implementation and validation | Proposed | Separate owner authorization required |
 
 Public deployment remains blocked by unresolved upstream licensing. Review [known issues](06_KNOWN_ISSUES.md) before planning a release.
